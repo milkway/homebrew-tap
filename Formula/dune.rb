@@ -1,24 +1,24 @@
 class Dune < Formula
   desc "Circuit simulator derived from Berkeley SPICE3f5 and ngspice (`dune` command)"
   homepage "https://milkway.github.io/dune/"
-  version "0.9.0"
+  version "0.9.1"
   license all_of: ["BSD-3-Clause", "ECL-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/milkway/dune/releases/download/v0.9.0/dune-aarch64-apple-darwin.tar.gz"
-      sha256 "73a6e49710d3e7521577c868b5736faa417eedfda870c12cadda9738b61f0ab6"
+      url "https://github.com/milkway/dune/releases/download/v0.9.1/dune-aarch64-apple-darwin.tar.gz"
+      sha256 "887d379c90f1e1a06d60eaf4a67e2edb3922c2cb8a31c587474b76842bf45176"
     end
     on_intel do
-      url "https://github.com/milkway/dune/releases/download/v0.9.0/dune-x86_64-apple-darwin.tar.gz"
-      sha256 "e040147b90c632430bfe5e15d5ee9cf107456105e9cea331bd536369583b23e5"
+      url "https://github.com/milkway/dune/releases/download/v0.9.1/dune-x86_64-apple-darwin.tar.gz"
+      sha256 "85c74f5e811d36c789eec80bdc135929f36a3a0ce60431b27fff686b8663cb3c"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/milkway/dune/releases/download/v0.9.0/dune-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "018e972235cb02b07b551857b52127befa9fd355119ed991e608504b82c70a2c"
+      url "https://github.com/milkway/dune/releases/download/v0.9.1/dune-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "be6e2042126020b88e537394ba7d07942c00861a44434b91d4bcc76dc5c929bc"
     end
   end
 
